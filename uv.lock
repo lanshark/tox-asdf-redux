@@ -362,7 +362,7 @@ wheels = [
 
 [[package]]
 name = "tox"
-version = "4.67.5"
+version = "4.68.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cachetools" },
@@ -377,9 +377,9 @@ dependencies = [
     { name = "typing-extensions", marker = "python_full_version < '3.13'" },
     { name = "virtualenv" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/33/d4/58a31918cbae4aea4a3c0f320fe94e616f0c0ca53c0d2fc87b578a8e1dc7/tox-4.67.5.tar.gz", hash = "sha256:f1872e30d89c8d18cbdf3b93c4c7dc04d4f3928c0af413e9ae5b71ba3f1c438d", size = 416551, upload-time = "2026-10-31T04:31:01.987Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/84/6e/5f10a25275031443d68121e64c9713ae60ec4806b426e6c40b548522085c/tox-4.68.3.tar.gz", hash = "sha256:b0fef7470a903aca0d09200676d05b326634ae2c00ee5f116499bfe195fc873c", size = 538692, upload-time = "2026-12-10T00:48:27.075Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/35/ee/331b99edc9a23c4b9af08f8a0f4d6925e78255fac9a3398e46b1af6a05fd/tox-4.67.5-py3-none-any.whl", hash = "sha256:2ce2844114ff4c50024d9bbdea19a2f3cabe66736d8cf6a3398ad9a3b3ce60fd", size = 259515, upload-time = "2026-10-31T04:31:00.214Z" },
+    { url = "https://files.pythonhosted.org/packages/f2/52/f7f33dc7563e94b1cefba44ca1afe0b3bf1a9d5c3ae7779bf27b06d89edd/tox-4.68.3-py3-none-any.whl", hash = "sha256:24fa1118893967a80b54b6763f82de4c0447b80388eb80520d6f525d4f7518da", size = 405307, upload-time = "2026-12-10T00:48:25.236Z" },
 ]
 
 [[package]]
